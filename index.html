@@ -1,0 +1,238 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ma collection de 2 €</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#f6f3ee; --surface:#fffdf9; --ink:#1d1b18; --muted:#6f6a62; --line:#e4ded3;
+  --gold:#9a7630; --gold-soft:#f1e7d2; --chip:#efe9df; --shadow:0 1px 2px rgba(0,0,0,.05),0 6px 20px rgba(60,40,10,.07);
+  --r1:#b4232a; --r1s:#fbe3e1; --r2:#c2561a; --r2s:#fde9da; --r3:#8a6d12; --r3s:#f6efcf; --r4:#3f6b46; --r4s:#e2efe2; --r5:#6f6a62; --r5s:#ece8e1;
+}
+@media (prefers-color-scheme:dark){
+  :root{--bg:#15130f; --surface:#1e1b16; --ink:#f1ece3; --muted:#a39b8e; --line:#332e26;
+    --gold:#d6b06a; --gold-soft:#3a3020; --chip:#29251e; --shadow:0 1px 2px rgba(0,0,0,.3),0 8px 24px rgba(0,0,0,.35);
+    --r1:#ff8a84; --r1s:#3d1d1c; --r2:#ffa66b; --r2s:#3d2618; --r3:#e5c95a; --r3s:#352e14; --r4:#8fd39a; --r4s:#1c3020; --r5:#b3ab9e; --r5s:#2b2721;}
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 Inter,system-ui,sans-serif}
+.wrap{max-width:1180px;margin:0 auto;padding:0 16px}
+header{padding:44px 0 20px}
+h1{font-family:Fraunces,Georgia,serif;font-weight:600;font-size:clamp(30px,5vw,46px);margin:0 0 6px;letter-spacing:-.01em}
+.sub{color:var(--muted);margin:0}
+.stats{display:flex;gap:12px;flex-wrap:wrap;margin:22px 0 0}
+.stat{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:12px 18px;min-width:120px}
+.stat b{display:block;font-family:Fraunces,serif;font-size:26px;font-weight:600;color:var(--gold)}
+.stat span{color:var(--muted);font-size:13px}
+.bar{height:6px;background:var(--chip);border-radius:9px;overflow:hidden;margin-top:6px}
+.bar i{display:block;height:100%;background:var(--gold);border-radius:9px}
+.tabs{display:flex;gap:4px;margin-top:26px;border-bottom:1px solid var(--line)}
+.tab{font:inherit;font-weight:600;background:none;border:none;color:var(--muted);padding:10px 14px;cursor:pointer;border-bottom:2px solid transparent;margin-bottom:-1px}
+.tab[aria-selected=true]{color:var(--ink);border-color:var(--gold)}
+.tab .n{font-weight:500;color:var(--muted);margin-left:4px}
+.toolbar{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 90%,transparent);backdrop-filter:blur(10px);
+  padding:12px 0;border-bottom:1px solid var(--line);margin-bottom:20px}
+.row{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+input[type=search],select{font:inherit;color:var(--ink);background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:9px 12px}
+input[type=search]{flex:1;min-width:200px}
+label.chk[hidden]{display:none}
+label.chk{display:flex;align-items:center;gap:6px;color:var(--muted);font-size:14px}
+.chips{display:flex;gap:6px;flex-wrap:wrap;margin-top:10px;max-height:140px;overflow:auto}
+.chip{font:inherit;font-size:13px;border:1px solid transparent;background:var(--chip);color:var(--ink);border-radius:999px;padding:5px 12px;cursor:pointer;white-space:nowrap}
+.chip .n{color:var(--muted);margin-left:4px}
+.chip[aria-pressed=true]{background:var(--gold-soft);border-color:var(--gold)}
+.group h2{font-family:Fraunces,serif;font-weight:600;font-size:22px;margin:26px 0 12px;display:flex;align-items:baseline;gap:10px;flex-wrap:wrap}
+.group h2 small{font-family:Inter;font-size:13px;color:var(--muted);font-weight:500}
+.group h2 .bar{flex:0 0 120px;align-self:center;margin:0}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:14px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:14px;box-shadow:var(--shadow);cursor:pointer;
+  transition:transform .15s ease;text-align:left;font:inherit;color:inherit;display:flex;flex-direction:column}
+.card:hover{transform:translateY(-2px)}
+.coin{aspect-ratio:1;width:84%;margin:2px auto 12px;display:grid;place-items:center}
+.coin img{width:100%;height:100%;object-fit:contain;display:block;filter:drop-shadow(0 4px 8px rgba(0,0,0,.25))}
+.coin.ph{border-radius:50%;border:2px dashed var(--line);color:var(--muted);font-size:12px;text-align:center;padding:12px}
+.missing .coin img{clip-path:circle(49%);filter:grayscale(.15) drop-shadow(0 3px 6px rgba(0,0,0,.18));opacity:.92}
+.meta{display:flex;justify-content:space-between;align-items:center;gap:6px;font-size:12px;color:var(--muted);margin-bottom:4px}
+.tag{border-radius:6px;padding:1px 7px;font-weight:600;font-size:11px;background:var(--chip);white-space:nowrap}
+.tag.c{background:var(--gold-soft);color:var(--gold)}
+.card h3{font-size:14.5px;font-weight:600;margin:0;line-height:1.3}
+.card p{margin:4px 0 0;color:var(--muted);font-size:13px}
+.tir{margin-top:auto;padding-top:10px;display:flex;justify-content:space-between;align-items:center;gap:6px;font-size:12.5px}
+.tir b{font-weight:600}
+.rar{border-radius:999px;padding:2px 8px;font-size:11px;font-weight:600;white-space:nowrap}
+.rar.r1{background:var(--r1s);color:var(--r1)} .rar.r2{background:var(--r2s);color:var(--r2)} .rar.r3{background:var(--r3s);color:var(--r3)}
+.rar.r4{background:var(--r4s);color:var(--r4)} .rar.r5{background:var(--r5s);color:var(--r5)} .rar.r0{background:var(--chip);color:var(--muted)}
+.legend{display:flex;gap:6px;flex-wrap:wrap;align-items:center;font-size:12px;color:var(--muted);margin-top:10px}
+.empty{color:var(--muted);padding:40px 0;text-align:center}
+dialog{border:none;border-radius:20px;padding:0;max-width:min(520px,94vw);background:var(--surface);color:var(--ink);box-shadow:0 20px 60px rgba(0,0,0,.4)}
+dialog::backdrop{background:rgba(10,8,5,.6)}
+.dlg{position:relative}
+.dlg .pic{background:radial-gradient(circle at 50% 40%,var(--gold-soft),var(--surface) 70%);padding:26px 26px 6px;display:grid;place-items:center}
+.dlg .pic img{width:min(330px,70vw);aspect-ratio:1;object-fit:contain;filter:drop-shadow(0 8px 16px rgba(0,0,0,.3))}
+.dlg .body{padding:14px 22px 22px}
+.dlg h3{font-family:Fraunces,serif;font-size:21px;margin:4px 0 6px;line-height:1.25}
+.dlg dl{display:grid;grid-template-columns:auto 1fr;gap:4px 14px;margin:14px 0 0;font-size:14px}
+.dlg dt{color:var(--muted)} .dlg dd{margin:0}
+.note{font-size:12.5px;color:var(--muted);margin-top:10px}
+.close{position:absolute;top:10px;right:10px;border:none;background:rgba(0,0,0,.55);color:#fff;border-radius:50%;width:34px;height:34px;font-size:18px;cursor:pointer;z-index:2}
+footer{color:var(--muted);font-size:13px;padding:40px 0}
+footer a{color:inherit}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <h1>Ma collection de pièces de 2 €</h1>
+    <p class="sub">Pièces commémoratives et faces nationales de la zone euro.</p>
+    <div class="stats" id="stats"></div>
+    <div class="tabs" role="tablist">
+      <button class="tab" role="tab" data-tab="mine" aria-selected="true">Ma collection<span class="n" id="n-mine"></span></button>
+      <button class="tab" role="tab" data-tab="missing" aria-selected="false">Pièces manquantes<span class="n" id="n-missing"></span></button>
+    </div>
+  </header>
+</div>
+<div class="toolbar"><div class="wrap">
+  <div class="row">
+    <input type="search" id="q" placeholder="Rechercher (Rodin, JO, Hamburg…)">
+    <select id="type"><option value="">Tous les types</option><option>Commémorative</option><option>Commune</option><option>Courante</option></select>
+    <select id="rar"><option value="">Toutes raretés</option></select>
+    <select id="sort"></select>
+    <label class="chk" id="annWrap" hidden><input type="checkbox" id="ann" checked> Inclure les pièces annoncées</label>
+  </div>
+  <div class="chips" id="chips"></div>
+</div></div>
+<main class="wrap" id="list"></main>
+<div class="wrap"><footer>
+  Rareté estimée d'après le tirage officiel : <span id="legend"></span><br>
+  Catalogue et tirages : listes Wikipédia des pièces commémoratives de 2 € (2004-2026) et tableaux de tirage des faces nationales. Les images des pièces manquantes sont chargées depuis Wikipédia (connexion nécessaire).
+</footer></div>
+
+<dialog id="dlg"><div class="dlg">
+  <button class="close" aria-label="Fermer" onclick="dlg.close()">×</button>
+  <div class="pic" id="d-pic"></div>
+  <div class="body">
+    <div class="meta"><span id="d-pays"></span><span class="tag" id="d-type"></span></div>
+    <h3 id="d-title"></h3><p id="d-desc" style="margin:0;color:var(--muted)"></p>
+    <dl id="d-dl"></dl>
+    <p class="note" id="d-note"></p>
+  </div>
+</div></dialog>
+
+<script src="data.js"></script>
+<script>
+const FLAGS={"Allemagne":"🇩🇪","Andorre":"🇦🇩","Autriche":"🇦🇹","Belgique":"🇧🇪","Bulgarie":"🇧🇬","Chypre":"🇨🇾","Croatie":"🇭🇷","Espagne":"🇪🇸","Estonie":"🇪🇪","Finlande":"🇫🇮","France":"🇫🇷","Grèce":"🇬🇷","Irlande":"🇮🇪","Italie":"🇮🇹","Lettonie":"🇱🇻","Lituanie":"🇱🇹","Luxembourg":"🇱🇺","Malte":"🇲🇹","Monaco":"🇲🇨","Pays-Bas":"🇳🇱","Portugal":"🇵🇹","Saint-Marin":"🇸🇲","Slovaquie":"🇸🇰","Slovénie":"🇸🇮","Vatican":"🇻🇦"};
+const RAR=[[50000,'Très rare','r1'],[300000,'Rare','r2'],[1000000,'Peu courante','r3'],[10000000,'Courante','r4'],[Infinity,'Très courante','r5']];
+const rarity=t=>t==null?['Tirage inconnu','r0',9]:(i=>[RAR[i][1],RAR[i][2],i])(RAR.findIndex(r=>t<r[0]));
+const fmt=n=>n==null?'—':n>=1e6?(n/1e6).toLocaleString('fr-FR',{maximumFractionDigits:n<1e7?2:1})+' M':n.toLocaleString('fr-FR');
+const $=id=>document.getElementById(id);
+const norm=s=>String(s).normalize('NFD').replace(/[̀-ͯ]/g,'').toLowerCase();
+const esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const wiki=(f,w)=>f?`https://fr.wikipedia.org/wiki/Special:FilePath/${encodeURIComponent(f)}?width=${w}`:null;
+
+const coins=COINS, cat=CATALOG, owned=new Set(coins.map(c=>c.cat));
+const missing=cat.filter(c=>!owned.has(c.id));
+const catByPays={}; cat.forEach(c=>catByPays[c.pays]=(catByPays[c.pays]||0)+1);
+const ownByPays={}; cat.forEach(c=>{if(owned.has(c.id)) ownByPays[c.pays]=(ownByPays[c.pays]||0)+1});
+let tab='mine', pays=null;
+
+// stats
+const rarest=coins.filter(c=>c.tirage&&c.type!=='Courante').sort((a,b)=>a.tirage-b.tirage)[0];
+const pct=Math.round(owned.size/cat.length*1000)/10;
+$('stats').innerHTML=[
+  [coins.length,'pièces'],[owned.size,'pièces différentes'],[Object.keys(ownByPays).length,'pays'],
+  [coins.filter(c=>c.type!=='Courante').length,'commémoratives']].map(([b,s])=>`<div class="stat"><b>${b}</b><span>${s}</span></div>`).join('')+
+  `<div class="stat" style="min-width:200px"><b>${pct.toLocaleString('fr-FR')} %</b><span>du catalogue (${owned.size} / ${cat.length})</span><div class="bar"><i style="width:${pct}%"></i></div></div>`+
+  `<div class="stat"><b>${fmt(rarest.tirage)}</b><span>ta commémorative la plus rare : ${esc(rarest.titre)} (${rarest.pays} ${rarest.annee})</span></div>`;
+$('n-mine').textContent=coins.length; $('n-missing').textContent=missing.length;
+$('legend').innerHTML=RAR.map((r,i)=>`<span class="rar ${r[2]}">${r[1]}</span> ${i===0?'&lt; 50 000':i===1?'&lt; 300 000':i===2?'&lt; 1 M':i===3?'&lt; 10 M':'≥ 10 M'}`).join(' · ');
+RAR.forEach(r=>$('rar').insertAdjacentHTML('beforeend',`<option value="${r[2]}">${r[1]}</option>`));
+
+const SORTS={mine:[['pays','Grouper par pays'],['annee','Grouper par année'],['rare','Plus rares d\'abord'],['recent','Plus récentes d\'abord']],
+             missing:[['pays','Grouper par pays'],['annee','Grouper par année'],['rare','Plus rares d\'abord'],['common','Plus faciles à trouver']]};
+function setTab(t){
+  tab=t; pays=null;
+  document.querySelectorAll('.tab').forEach(b=>b.setAttribute('aria-selected',b.dataset.tab===t));
+  $('sort').innerHTML=SORTS[t].map(([v,l])=>`<option value="${v}">${l}</option>`).join('');
+  $('annWrap').hidden=t!=='missing'; chips(); render();
+}
+document.querySelectorAll('.tab').forEach(b=>b.onclick=()=>setTab(b.dataset.tab));
+
+function chips(){
+  let html;
+  if(tab==='mine'){
+    const cnt={}; coins.forEach(c=>cnt[c.pays]=(cnt[c.pays]||0)+1);
+    const keys=Object.keys(cnt).sort((a,b)=>cnt[b]-cnt[a]||a.localeCompare(b));
+    html=`<button class="chip" aria-pressed="${!pays}" data-p="">Tous<span class="n">${coins.length}</span></button>`+
+      keys.map(k=>`<button class="chip" aria-pressed="${pays===k}" data-p="${k}">${FLAGS[k]||''} ${k}<span class="n">${cnt[k]}</span></button>`).join('');
+  } else {
+    const keys=Object.keys(catByPays).sort((a,b)=>a.localeCompare(b));
+    html=`<button class="chip" aria-pressed="${!pays}" data-p="">Tous<span class="n">${missing.length}</span></button>`+
+      keys.map(k=>`<button class="chip" aria-pressed="${pays===k}" data-p="${k}">${FLAGS[k]||''} ${k}<span class="n">${ownByPays[k]||0}/${catByPays[k]}</span></button>`).join('');
+  }
+  $('chips').innerHTML=html;
+}
+$('chips').onclick=e=>{const b=e.target.closest('.chip'); if(!b) return; pays=b.dataset.p||null; chips(); render();};
+
+function rarTag(t){const [l,c]=rarity(t); return `<span class="rar ${c}">${l}</span>`;}
+function cardMine(c,i){
+  return `<button class="card" data-k="m${i}">
+    <div class="coin"><img loading="lazy" src="img/${c.f}.webp" alt="${esc(c.titre)}"></div>
+    <div class="meta"><span>${FLAGS[c.pays]||''} ${c.pays} · ${c.annee}</span><span class="tag ${c.type!=='Courante'?'c':''}">${c.type}</span></div>
+    <h3>${esc(c.titre)}</h3>${c.desc?`<p>${esc(c.desc)}</p>`:''}
+    <div class="tir"><span>Tirage <b>${fmt(c.tirage)}</b></span>${rarTag(c.tirage)}</div></button>`;
+}
+function cardMiss(c,i){
+  const src=wiki(c.img,240);
+  const pic=src?`<div class="coin"><img loading="lazy" src="${src}" alt="" onerror="this.parentNode.className='coin ph';this.parentNode.textContent='Pas d\\'image'"></div>`
+               :`<div class="coin ph">${c.type==='Courante'?'Face courante':'Pas d\'image'}</div>`;
+  return `<button class="card" data-k="x${i}">${pic}
+    <div class="meta"><span>${FLAGS[c.pays]||''} ${c.pays} · ${c.periode||c.annee}</span><span class="tag ${c.type!=='Courante'?'c':''}">${c.annonce?'Annoncée':c.type}</span></div>
+    <h3>${esc(c.titre)}</h3>
+    <div class="tir">${c.type==='Courante'?'<span>Tirages variables selon l\'année</span>':`<span>Tirage <b>${fmt(c.tirage)}</b></span>${rarTag(c.tirage)}`}</div></button>`;
+}
+function render(){
+  const q=norm($('q').value.trim()), t=$('type').value, r=$('rar').value, s=$('sort').value, ann=$('ann').checked;
+  const src=tab==='mine'?coins:missing;
+  let list=src.map((c,i)=>({c,i})).filter(({c})=>(!pays||c.pays===pays)&&(!t||c.type===t)&&
+    (!r||rarity(c.tirage)[1]===r)&&(tab==='mine'||ann||!c.annonce)&&
+    (!q||norm([c.titre,c.desc,c.ref,c.pays,c.annee,c.type].join(' ')).includes(q)));
+  const card=x=>tab==='mine'?cardMine(x.c,x.i):cardMiss(x.c,x.i);
+  if(!list.length){$('list').innerHTML=`<p class="empty">${tab==='missing'&&!q&&!t&&!r?'Rien ne manque ici, bravo !':'Aucune pièce ne correspond.'}</p>`;return;}
+  const big=v=>v==null?Infinity:v;
+  if(s==='rare'||s==='recent'||s==='common'){
+    list.sort(s==='rare'?(a,b)=>big(a.c.tirage)-big(b.c.tirage):s==='common'?(a,b)=>(b.c.tirage||0)-(a.c.tirage||0):(a,b)=>b.c.annee-a.c.annee);
+    $('list').innerHTML=`<div class="grid">${list.map(card).join('')}</div>`;return;
+  }
+  const key=s==='annee'?'annee':'pays', groups={};
+  list.forEach(x=>(groups[x.c[key]]=groups[x.c[key]]||[]).push(x));
+  const order=Object.keys(groups).sort((a,b)=>key==='annee'?b-a:(tab==='mine'?(groups[b].length-groups[a].length||a.localeCompare(b)):a.localeCompare(b)));
+  $('list').innerHTML=order.map(g=>{
+    const items=groups[g].sort((a,b)=>key==='annee'?a.c.pays.localeCompare(b.c.pays):a.c.annee-b.c.annee);
+    let extra='';
+    if(key==='pays'&&tab==='missing'){const o=ownByPays[g]||0,tot=catByPays[g]; extra=`<span class="bar"><i style="width:${o/tot*100}%"></i></span><small>${o} / ${tot} possédées</small>`;}
+    return `<section class="group${tab==='missing'?' missing':''}"><h2>${key==='pays'?(FLAGS[g]||'')+' ':''}${g}<small>${items.length} pièce${items.length>1?'s':''}${tab==='missing'?' manquante'+(items.length>1?'s':''):''}</small>${extra}</h2>
+      <div class="grid">${items.map(card).join('')}</div></section>`}).join('');
+}
+['q','type','rar','sort','ann'].forEach(id=>$(id).addEventListener('input',render));
+
+$('list').onclick=e=>{const b=e.target.closest('.card'); if(!b) return;
+  const k=b.dataset.k, mine=k[0]==='m', c=(mine?coins:missing)[+k.slice(1)];
+  const img=mine?`img/${c.f}.webp`:wiki(c.img,500);
+  $('d-pic').innerHTML=img?`<img src="${img}" alt="">`:`<div class="coin ph" style="width:200px">Pas d'image</div>`;
+  $('d-pays').textContent=`${FLAGS[c.pays]||''} ${c.pays}`; $('d-type').textContent=c.annonce?'Annoncée':c.type;
+  $('d-title').textContent=c.titre; $('d-desc').textContent=mine?(c.desc||''):'';
+  const [rl]=rarity(c.tirage);
+  $('d-dl').innerHTML=`<dt>Année</dt><dd>${c.periode||c.annee}</dd>`+
+    (c.type==='Courante'&&!mine?'':`<dt>Tirage</dt><dd>${c.tirage!=null?c.tirage.toLocaleString('fr-FR')+' pièces':'inconnu'}</dd><dt>Rareté</dt><dd>${rl}</dd>`)+
+    (mine&&c.atelier?`<dt>Atelier</dt><dd>${c.atelier}</dd>`:'')+(mine?`<dt>Photo</dt><dd>${c.f}.JPG</dd>`:'')+
+    (mine&&c.ref&&c.ref!==c.titre?`<dt>Référence</dt><dd>${esc(c.ref)}</dd>`:'');
+  $('d-note').textContent=mine?(c.tirageNote||''):(c.type==='Courante'?'Face nationale courante : le tirage dépend du millésime.':c.pays==='Allemagne'&&c.type==='Commémorative'?'Tirage total, tous ateliers confondus (A, D, F, G, J).':'');
+  $('dlg').showModal();};
+$('dlg').addEventListener('click',e=>{if(e.target===$('dlg')) $('dlg').close();});
+setTab('mine');
+</script>
+</body>
+</html>

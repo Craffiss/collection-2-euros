@@ -8,7 +8,9 @@
   "desc": "Lutte contre le cancer du sein (1992-2017)",
   "cat": "c213",
   "tirage": 10000000,
-  "ref": "25e anniversaire du ruban rose, symbole de la lutte contre le cancer du sein"
+  "ref": "25e anniversaire du ruban rose, symbole de la lutte contre le cancer du sein",
+  "etat": 3,
+  "histoire": "Le ruban rose devient en 1992 le symbole de la lutte contre le cancer du sein, popularisé aux États-Unis par Evelyn Lauder et le magazine Self. La pièce marque ses 25 ans."
  },
  {
   "f": "P1158961",
@@ -19,7 +21,9 @@
   "desc": "Lutte contre le cancer du sein (1992-2017)",
   "cat": "c213",
   "tirage": 10000000,
-  "ref": "25e anniversaire du ruban rose, symbole de la lutte contre le cancer du sein"
+  "ref": "25e anniversaire du ruban rose, symbole de la lutte contre le cancer du sein",
+  "etat": 3,
+  "histoire": "Le ruban rose devient en 1992 le symbole de la lutte contre le cancer du sein, popularisé aux États-Unis par Evelyn Lauder et le magazine Self. La pièce marque ses 25 ans."
  },
  {
   "f": "P1158894",
@@ -32,7 +36,9 @@
   "cat": "c202",
   "tirage": 30000000,
   "tirageNote": "Tirage total, tous ateliers confondus (A, D, F, G, J).",
-  "ref": "Présidence de la Rhénanie-Palatinat au Bundesrat"
+  "ref": "Présidence de la Rhénanie-Palatinat au Bundesrat",
+  "etat": 3,
+  "histoire": "La « porte noire » de Trèves gardait l'entrée de la ville romaine vers 170 après J.-C. C'est l'une des portes romaines les mieux conservées au nord des Alpes, classée à l'UNESCO."
  },
  {
   "f": "P1158895",
@@ -45,7 +51,9 @@
   "cat": "c29",
   "tirage": 30000000,
   "tirageNote": "Tirage total, tous ateliers confondus (A, D, F, G, J).",
-  "ref": "Présidence de Hambourg au Bundesrat"
+  "ref": "Présidence de Hambourg au Bundesrat",
+  "etat": 3,
+  "histoire": "Surnommée « Michel », cette église baroque est l'emblème de Hambourg. Sa tour de 132 m servait de repère aux marins qui remontaient l'Elbe."
  },
  {
   "f": "P1158896",
@@ -58,7 +66,9 @@
   "cat": "c21",
   "tirage": 30000000,
   "tirageNote": "Tirage total, tous ateliers confondus (A, D, F, G, J).",
-  "ref": "Présidence du Mecklembourg-Poméranie-Occidentale au Bundesrat"
+  "ref": "Présidence du Mecklembourg-Poméranie-Occidentale au Bundesrat",
+  "etat": 3,
+  "histoire": "Posé sur une île, le château de Schwerin était la résidence des grands-ducs de Mecklembourg. Il abrite aujourd'hui le parlement du Land."
  },
  {
   "f": "P1158897",
@@ -71,7 +81,9 @@
   "cat": "c21",
   "tirage": 30000000,
   "tirageNote": "Tirage total, tous ateliers confondus (A, D, F, G, J).",
-  "ref": "Présidence du Mecklembourg-Poméranie-Occidentale au Bundesrat"
+  "ref": "Présidence du Mecklembourg-Poméranie-Occidentale au Bundesrat",
+  "etat": 3,
+  "histoire": "Posé sur une île, le château de Schwerin était la résidence des grands-ducs de Mecklembourg. Il abrite aujourd'hui le parlement du Land."
  },
  {
   "f": "P1158898",
@@ -84,7 +96,9 @@
   "cat": "c39",
   "tirage": 30000000,
   "tirageNote": "Tirage total, tous ateliers confondus (A, D, F, G, J).",
-  "ref": "Présidence de la Sarre au Bundesrat"
+  "ref": "Présidence de la Sarre au Bundesrat",
+  "etat": 3,
+  "histoire": "Chef-d'œuvre baroque protestant de l'architecte Friedrich Joachim Stengel, consacré en 1775. Détruite pendant la Seconde Guerre mondiale, l'église a été reconstruite."
  },
  {
   "f": "P1158899",
@@ -97,7 +111,9 @@
   "cat": "c141",
   "tirage": 30000000,
   "tirageNote": "Tirage total, tous ateliers confondus (A, D, F, G, J).",
-  "ref": "Présidence de la Hesse au Bundesrat"
+  "ref": "Présidence de la Hesse au Bundesrat",
+  "etat": 3,
+  "histoire": "C'est dans cette église de Francfort que siège en 1848 le premier parlement librement élu de toute l'Allemagne."
  },
  {
   "f": "P1158900",
@@ -110,7 +126,9 @@
   "cat": "c234",
   "tirage": 30000000,
   "tirageNote": "Tirage total, tous ateliers confondus (A, D, F, G, J).",
-  "ref": "Présidence de Berlin au Bundesrat"
+  "ref": "Présidence de Berlin au Bundesrat",
+  "etat": 3,
+  "histoire": "Construit à la fin du XVIIe siècle pour Sophie-Charlotte, future reine de Prusse, c'est le plus grand château de Berlin."
  },
  {
   "f": "P1158901",
@@ -123,7 +141,9 @@
   "cat": "c61",
   "tirage": 30000000,
   "tirageNote": "Tirage total, tous ateliers confondus (A, D, F, G, J).",
-  "ref": "Présidence de la Rhénanie-du-Nord-Westphalie au Bundesrat"
+  "ref": "Présidence de la Rhénanie-du-Nord-Westphalie au Bundesrat",
+  "etat": 3,
+  "histoire": "Commencée en 1248, la cathédrale de Cologne n'a été achevée qu'en 1880, plus de 600 ans plus tard. Ses flèches culminent à 157 m."
  },
  {
   "f": "P1158902",
@@ -136,7 +156,9 @@
   "cat": "c398",
   "tirage": 30500000,
   "tirageNote": "Tirage total, tous ateliers confondus (A, D, F, G, J).",
-  "ref": "Présidence de Hambourg au Bundesrat"
+  "ref": "Présidence de Hambourg au Bundesrat",
+  "etat": 4,
+  "histoire": "Cette salle de concert signée Herzog & de Meuron est posée sur un ancien entrepôt du port. Elle a ouvert en janvier 2017, après des années de retard."
  },
  {
   "f": "P1158903",
@@ -149,7 +171,9 @@
   "cat": "c92",
   "tirage": 30000000,
   "tirageNote": "Tirage total, tous ateliers confondus (A, D, F, G, J).",
-  "ref": "Présidence du Bade-Wurtemberg au Bundesrat"
+  "ref": "Présidence du Bade-Wurtemberg au Bundesrat",
+  "etat": 3,
+  "histoire": "Fondée en 1147 par des moines cisterciens, Maulbronn est l'un des ensembles monastiques médiévaux les mieux conservés d'Europe. Elle est classée à l'UNESCO depuis 1993."
  },
  {
   "f": "P1158904",
@@ -162,7 +186,9 @@
   "cat": "c77",
   "tirage": 30000000,
   "tirageNote": "Tirage total, tous ateliers confondus (A, D, F, G, J).",
-  "ref": "Présidence de la Bavière au Bundesrat"
+  "ref": "Présidence de la Bavière au Bundesrat",
+  "etat": 3,
+  "histoire": "Louis II de Bavière lance ce château de conte de fées en 1869, mais n'y vivra presque pas. Il ouvre aux visiteurs en 1886, quelques semaines après sa mort."
  },
  {
   "f": "P1158905",
@@ -175,7 +201,9 @@
   "cat": "c336",
   "tirage": 30000000,
   "tirageNote": "Tirage total, tous ateliers confondus (A, D, F, G, J).",
-  "ref": "Présidence de la Saxe-Anhalt au Bundesrat"
+  "ref": "Présidence de la Saxe-Anhalt au Bundesrat",
+  "etat": 4,
+  "histoire": "Commencée en 1209, c'est la première cathédrale gothique d'Allemagne. L'empereur Otton Ier y est enterré."
  },
  {
   "f": "P1158906",
@@ -188,7 +216,9 @@
   "cat": "c170",
   "tirage": 30000000,
   "tirageNote": "Tirage total, tous ateliers confondus (A, D, F, G, J).",
-  "ref": "Présidence de la Saxe au Bundesrat"
+  "ref": "Présidence de la Saxe au Bundesrat",
+  "etat": 3,
+  "histoire": "Ce palais baroque de Dresde a été bâti au début du XVIIIe siècle pour Auguste le Fort, qui y donnait ses fêtes. La pièce montre la Porte de la Couronne."
  },
  {
   "f": "P1158907",
@@ -196,12 +226,14 @@
   "annee": 2019,
   "type": "Commémorative",
   "titre": "Bundesrat – 70 ans",
-  "desc": "Série Bundesländer I (dernière pièce)",
+  "desc": "Série Bundesländer I",
   "atelier": "J",
   "cat": "c270",
   "tirage": 30000000,
   "tirageNote": "Tirage total, tous ateliers confondus (A, D, F, G, J).",
-  "ref": "70e anniversaire de la fondation du Bundesrat, en 1949 à Bonn"
+  "ref": "70e anniversaire de la fondation du Bundesrat, en 1949 à Bonn",
+  "etat": 4,
+  "histoire": "La chambre des Länder s'est réunie pour la première fois le 7 septembre 1949 à Bonn. La pièce montre son siège berlinois, l'ancienne Chambre des seigneurs de Prusse."
  },
  {
   "f": "P1158908",
@@ -212,7 +244,9 @@
   "desc": "Réouverture de la cathédrale",
   "cat": "c482",
   "tirage": 20000000,
-  "ref": "Réouverture de la Cathédrale Notre-Dame de Paris"
+  "ref": "Réouverture de la Cathédrale Notre-Dame de Paris",
+  "etat": 5,
+  "histoire": "Ravagée par l'incendie du 15 avril 2019, la cathédrale a rouvert en décembre 2024 après cinq ans de chantier."
  },
  {
   "f": "P1158909",
@@ -225,7 +259,9 @@
   "cat": "c49",
   "tirage": 30000000,
   "tirageNote": "Tirage total, tous ateliers confondus (A, D, F, G, J).",
-  "ref": "Présidence de Brême au Bundesrat"
+  "ref": "Présidence de Brême au Bundesrat",
+  "etat": 3,
+  "histoire": "Dressé en 1404 devant l'hôtel de ville, le chevalier Roland symbolise la liberté de la ville marchande de Brême. Les deux sont classés à l'UNESCO."
  },
  {
   "f": "P1158910",
@@ -237,7 +273,10 @@
   "cat": "c469",
   "tirage": 30000000,
   "tirageNote": "Tirage total, tous ateliers confondus (A, D, F, G, J).",
-  "ref": "Présidence de la Sarre au Bundesrat"
+  "ref": "Présidence de la Sarre au Bundesrat",
+  "etat": 4,
+  "histoire": "Près de Mettlach, la Sarre fait presque demi-tour sur elle-même. Le panorama depuis le point de vue de la Cloef est la carte postale du Land.",
+  "atelier": "F"
  },
  {
   "f": "P1158911",
@@ -250,7 +289,9 @@
   "cat": "c505",
   "tirage": 30000000,
   "tirageNote": "Tirage total, tous ateliers confondus (A, D, F, G, J).",
-  "ref": "Présidence de Brême au Bundesrat"
+  "ref": "Présidence de Brême au Bundesrat",
+  "etat": 4,
+  "histoire": "Ce musée du climat ouvert en 2009 à Bremerhaven fait voyager autour du monde en suivant la longitude 8° Est, celle de la ville."
  },
  {
   "f": "P1158912",
@@ -261,7 +302,9 @@
   "desc": "Face nationale courante",
   "cat": "s9",
   "tirage": 47337950,
-  "ref": "Carte de la Croatie"
+  "ref": "Carte de la Croatie",
+  "etat": 3,
+  "histoire": "La Croatie a remplacé la kuna par l'euro le 1er janvier 2023. C'est donc une pièce de sa toute première année, avec le damier national en fond."
  },
  {
   "f": "P1158913",
@@ -272,7 +315,9 @@
   "desc": "Face nationale courante",
   "cat": "s1",
   "tirage": 200000,
-  "ref": "Armoiries d'Andorre"
+  "ref": "Armoiries d'Andorre",
+  "etat": 2,
+  "histoire": "Andorre n'est pas dans l'UE, mais frappe ses propres euros par accord depuis 2014. Ses petits tirages en font une belle trouvaille en circulation."
  },
  {
   "f": "P1158914",
@@ -283,7 +328,9 @@
   "desc": "Hommage au président (1932-2019)",
   "cat": "c377",
   "tirage": 9000000,
-  "ref": "90e anniversaire de la naissance du président de la République Jacques Chirac, le 29 novembre 1932 à Paris"
+  "ref": "90e anniversaire de la naissance du président de la République Jacques Chirac, le 29 novembre 1932 à Paris",
+  "etat": 4,
+  "histoire": "Président de 1995 à 2007, Jacques Chirac est né le 29 novembre 1932. La pièce marque le 90e anniversaire de sa naissance."
  },
  {
   "f": "P1158915",
@@ -294,7 +341,9 @@
   "desc": "50 ans de sa disparition (1890-1970)",
   "cat": "c314",
   "tirage": 18061940,
-  "ref": "50e anniversaire de la mort de Charles de Gaulle, le 9 novembre 1970 à Colombey les Deux Églises, du 130e anniversaire de sa naissance, le 22 novembre 1890 à Lille et du 80e anniversaire de l'Appel du 18 Juin"
+  "ref": "50e anniversaire de la mort de Charles de Gaulle, le 9 novembre 1970 à Colombey les Deux Églises, du 130e anniversaire de sa naissance, le 22 novembre 1890 à Lille et du 80e anniversaire de l'Appel du 18 Juin",
+  "etat": 4,
+  "histoire": "La pièce superpose deux visages : le général de 1940 et le président de la Ve République. 2020 réunissait trois anniversaires : sa naissance, l'Appel et sa mort."
  },
  {
   "f": "P1158916",
@@ -305,7 +354,9 @@
   "desc": "Centenaire de sa naissance (1916-2016)",
   "cat": "c181",
   "tirage": 10000000,
-  "ref": "100e anniversaire de la naissance du Président François Mitterrand, le 26 octobre 1916 à Jarnac"
+  "ref": "100e anniversaire de la naissance du Président François Mitterrand, le 26 octobre 1916 à Jarnac",
+  "etat": 2,
+  "histoire": "Président de 1981 à 1995, François Mitterrand a eu le plus long mandat de la Ve République. Il est né le 26 octobre 1916 à Jarnac."
  },
  {
   "f": "P1158917",
@@ -316,7 +367,9 @@
   "desc": "Face nationale courante",
   "cat": "s3",
   "tirage": 35042006,
-  "ref": "Roi Albert II (1er type)"
+  "ref": "Roi Albert II (1er type)",
+  "etat": 2,
+  "histoire": "Albert II a régné sur la Belgique de 1993 à 2013, avant d'abdiquer en faveur de son fils Philippe."
  },
  {
   "f": "P1158918",
@@ -327,7 +380,9 @@
   "desc": "Charles de Gaulle au micro de la BBC",
   "cat": "c53",
   "tirage": 20000000,
-  "ref": "70e anniversaire de l'appel du 18 Juin"
+  "ref": "70e anniversaire de l'appel du 18 Juin",
+  "etat": 3,
+  "histoire": "Le 18 juin 1940, depuis Londres, de Gaulle appelle au micro de la BBC à poursuivre le combat. Peu de Français l'ont entendu en direct."
  },
  {
   "f": "P1158919",
@@ -338,7 +393,9 @@
   "desc": "Centenaire de sa mort (1917-2017)",
   "cat": "c212",
   "tirage": 10000000,
-  "ref": "100e anniversaire de la mort du sculpteur français Auguste Rodin, le 17 novembre 1917 à Meudon"
+  "ref": "100e anniversaire de la mort du sculpteur français Auguste Rodin, le 17 novembre 1917 à Meudon",
+  "etat": 3,
+  "histoire": "Auguste Rodin meurt le 17 novembre 1917 à Meudon. La pièce le place face à son œuvre la plus connue, Le Penseur."
  },
  {
   "f": "P1158920",
@@ -349,7 +406,9 @@
   "desc": "Émission conjointe franco-allemande",
   "cat": "c97",
   "tirage": 10000000,
-  "ref": "50e anniversaire du Traité de l'Élysée, pièce française"
+  "ref": "50e anniversaire du Traité de l'Élysée, pièce française",
+  "etat": 3,
+  "histoire": "Le 22 janvier 1963, de Gaulle et Adenauer signent le traité qui scelle la réconciliation franco-allemande. La France et l'Allemagne ont partagé le même dessin."
  },
  {
   "f": "P1158921",
@@ -361,7 +420,10 @@
   "cat": "c434",
   "tirage": 30000000,
   "tirageNote": "Tirage total, tous ateliers confondus (A, D, F, G, J).",
-  "ref": "Présidence du Mecklembourg-Poméranie-Occidentale au Bundesrat"
+  "ref": "Présidence du Mecklembourg-Poméranie-Occidentale au Bundesrat",
+  "etat": 4,
+  "histoire": "Cette falaise de craie de 118 m domine la Baltique sur l'île de Rügen, dans le parc national de Jasmund.",
+  "atelier": "D"
  },
  {
   "f": "P1158922",
@@ -372,7 +434,9 @@
   "desc": "« Pour chaque enfant »",
   "cat": "c346",
   "tirage": 7500000,
-  "ref": "75e anniversaire de la création du Fonds des Nations unies pour l'enfance (Unicef), le 11 décembre 1946"
+  "ref": "75e anniversaire de la création du Fonds des Nations unies pour l'enfance (Unicef), le 11 décembre 1946",
+  "etat": 4,
+  "histoire": "L'UNICEF est créé le 11 décembre 1946 pour secourir les enfants de l'après-guerre. Il a reçu le prix Nobel de la paix en 1965."
  },
  {
   "f": "P1158923",
@@ -385,7 +449,9 @@
   "cat": "c235",
   "tirage": 30000000,
   "tirageNote": "Tirage total, tous ateliers confondus (A, D, F, G, J).",
-  "ref": "100e anniversaire de la naissance du chancelier fédéral d'Allemagne Helmut Schmidt, le 23 décembre 1918 à Hambourg"
+  "ref": "100e anniversaire de la naissance du chancelier fédéral d'Allemagne Helmut Schmidt, le 23 décembre 1918 à Hambourg",
+  "etat": 3,
+  "histoire": "Chancelier de 1974 à 1982, Helmut Schmidt a lancé avec Valéry Giscard d'Estaing le Système monétaire européen, ancêtre de l'euro."
  },
  {
   "f": "P1158924",
@@ -396,7 +462,9 @@
   "desc": "Face nationale courante",
   "cat": "s22",
   "tirage": 9000000,
-  "ref": "Grand-Duc Henri"
+  "ref": "Grand-Duc Henri",
+  "etat": 3,
+  "histoire": "Henri a été grand-duc de 2000 à 2025, avant d'abdiquer en faveur de son fils Guillaume. Son profil figure sur les pièces luxembourgeoises depuis le début de l'euro."
  },
  {
   "f": "P1158925",
@@ -407,7 +475,9 @@
   "desc": "Émission commune de la zone euro",
   "cat": "k2022-France",
   "tirage": 3500000,
-  "ref": "35 ans du programme Erasmus"
+  "ref": "35 ans du programme Erasmus",
+  "etat": 4,
+  "histoire": "Lancé en 1987, Erasmus a fait voyager des millions d'étudiants. Tous les pays de la zone euro ont frappé ce même dessin, avec le portrait d'Érasme."
  },
  {
   "f": "P1158926",
@@ -418,7 +488,9 @@
   "desc": "Hommage (1927-2017)",
   "cat": "c248",
   "tirage": 15000000,
-  "ref": "Simone Veil, née Jacob, femme politique née le 13 juillet 1927 à Nice et morte le 30 juin 2017 à Paris"
+  "ref": "Simone Veil, née Jacob, femme politique née le 13 juillet 1927 à Nice et morte le 30 juin 2017 à Paris",
+  "etat": 4,
+  "histoire": "Rescapée d'Auschwitz, ministre à l'origine de la loi de 1975 sur l'IVG, puis première présidente du Parlement européen élu. Le 78651 gravé est son matricule de déportée."
  },
  {
   "f": "P1158927",
@@ -429,7 +501,9 @@
   "desc": "Face nationale courante",
   "cat": "s2",
   "tirage": 196510000,
-  "ref": "Bertha von Suttner"
+  "ref": "Bertha von Suttner",
+  "etat": 2,
+  "histoire": "Écrivaine et militante autrichienne, auteure de « Bas les armes ! », elle est en 1905 la première femme à recevoir le prix Nobel de la paix."
  },
  {
   "f": "P1158928",
@@ -440,7 +514,9 @@
   "desc": "450 ans de sa naissance (1564-2014)",
   "cat": "c127",
   "tirage": 6500000,
-  "ref": "450e anniversaire de la naissance du savant italien Galilée, le 15 février 1564 à Pise"
+  "ref": "450e anniversaire de la naissance du savant italien Galilée, le 15 février 1564 à Pise",
+  "etat": 2,
+  "histoire": "Né à Pise en 1564, Galilée pointe sa lunette vers le ciel et découvre en 1610 quatre lunes de Jupiter."
  },
  {
   "f": "P1158929",
@@ -451,7 +527,9 @@
   "desc": "Isala Van Diest et Marie Popelin",
   "cat": "c62",
   "tirage": 5000000,
-  "ref": "100e anniversaire de la Journée internationale des droits de la femme"
+  "ref": "100e anniversaire de la Journée internationale des droits de la femme",
+  "etat": 2,
+  "histoire": "Isala Van Diest fut la première femme médecin de Belgique, et Marie Popelin la première docteure en droit, à qui l'on refusa pourtant le barreau."
  },
  {
   "f": "P1158930",
@@ -462,7 +540,9 @@
   "desc": "Face nationale courante (portrait par Raphaël)",
   "cat": "s19",
   "tirage": 27000000,
-  "ref": "Dante Alighieri"
+  "ref": "Dante Alighieri",
+  "etat": 2,
+  "histoire": "Le profil de l'auteur de la Divine Comédie est tiré d'une fresque de Raphaël, au Vatican."
  },
  {
   "f": "P1158931",
@@ -473,7 +553,9 @@
   "desc": "Face nationale courante",
   "cat": "s26",
   "tirage": 140500000,
-  "ref": "Reine Beatrix"
+  "ref": "Reine Beatrix",
+  "etat": 1,
+  "histoire": "Beatrix a régné de 1980 à 2013. Cette pièce a été frappée en 2001, avant même la mise en circulation de l'euro en janvier 2002."
  },
  {
   "f": "P1158932",
@@ -484,7 +566,9 @@
   "desc": "Marianne et « Liberté »",
   "cat": "c150",
   "tirage": 4020000,
-  "ref": "225e anniversaire de la Fête de la Fédération"
+  "ref": "225e anniversaire de la Fête de la Fédération",
+  "etat": 3,
+  "histoire": "Le 14 juillet 1790, un an après la prise de la Bastille, la foule célèbre l'unité du pays au Champ-de-Mars. Le texte gravé vient du poème « Liberté » de Paul Éluard."
  },
  {
   "f": "P1158933",
@@ -497,7 +581,9 @@
   "cat": "c435",
   "tirage": 30000000,
   "tirageNote": "Tirage total, tous ateliers confondus (A, D, F, G, J).",
-  "ref": "175 ans de la constitution de l'église Saint-Paul, adoptée le 27 mars 1849 par le Parlement de Francfort"
+  "ref": "175 ans de la constitution de l'église Saint-Paul, adoptée le 27 mars 1849 par le Parlement de Francfort",
+  "etat": 4,
+  "histoire": "Adoptée en mars 1849 à Francfort, cette constitution n'a jamais vraiment été appliquée, mais elle a inspiré la Loi fondamentale allemande actuelle."
  },
  {
   "f": "P1158934",
@@ -508,7 +594,9 @@
   "desc": "Colombe et sigles des pays de l'UE",
   "cat": "c149",
   "tirage": 4000000,
-  "ref": "70 ans de la fin de la Seconde Guerre mondiale"
+  "ref": "70 ans de la fin de la Seconde Guerre mondiale",
+  "etat": 3,
+  "histoire": "La pièce célèbre la paix depuis la fin de la Seconde Guerre mondiale en Europe, le 8 mai 1945. Les lettres sont les codes des pays de l'UE."
  },
  {
   "f": "P1158935",
@@ -519,7 +607,9 @@
   "desc": "Face nationale courante",
   "cat": "s30",
   "tirage": 5055000,
-  "ref": "Double croix sur trois collines"
+  "ref": "Double croix sur trois collines",
+  "etat": 2,
+  "histoire": "La double croix vient des armoiries slovaques. Les trois collines représentent les massifs des Tatras, de la Fatra et de la Matra."
  },
  {
   "f": "P1158936",
@@ -530,7 +620,9 @@
   "desc": "Face nationale courante",
   "cat": "s8",
   "tirage": 25000000,
-  "ref": "Idole de Pomos"
+  "ref": "Idole de Pomos",
+  "etat": 2,
+  "histoire": "Cette idole en forme de croix date d'environ 3000 ans avant J.-C. Chypre est passée à l'euro en 2008 : c'est un millésime de première année."
  },
  {
   "f": "P1158937",
@@ -541,7 +633,9 @@
   "desc": "2e semestre 2008",
   "cat": "c32",
   "tirage": 20000000,
-  "ref": "Présidence du Conseil de l'Union européenne"
+  "ref": "Présidence du Conseil de l'Union européenne",
+  "etat": 2,
+  "histoire": "La France a présidé le Conseil de l'UE du 1er juillet au 31 décembre 2008, en pleine crise financière."
  },
  {
   "f": "P1158938",
@@ -552,7 +646,9 @@
   "desc": "Face nationale courante (1er type)",
   "cat": "s15",
   "tirage": 49553000,
-  "ref": "Arbre de vie"
+  "ref": "Arbre de vie",
+  "etat": 3,
+  "histoire": "Dessiné par Joaquin Jimenez, cet arbre inscrit dans un hexagone a été la face française des 1 et 2 € jusqu'en 2021."
  },
  {
   "f": "P1158940",
@@ -563,7 +659,9 @@
   "desc": "Émission commune de la zone euro",
   "cat": "k2007-Autriche",
   "tirage": 9000000,
-  "ref": "50 ans du Traité de Rome"
+  "ref": "50 ans du Traité de Rome",
+  "etat": 2,
+  "histoire": "Signé le 25 mars 1957 par six pays, le traité de Rome fonde la Communauté économique européenne. C'est la première 2 € commémorative commune à toute la zone euro."
  },
  {
   "f": "P1158941",
@@ -574,7 +672,9 @@
   "desc": "Face nationale courante",
   "cat": "s28",
   "tirage": 61930775,
-  "ref": "Sceau royal de 1144"
+  "ref": "Sceau royal de 1144",
+  "etat": 2,
+  "histoire": "Au centre, le sceau d'Afonso Henriques, premier roi du Portugal, daté de 1144. Autour, les châteaux et les blasons du pays."
  },
  {
   "f": "P1158942",
@@ -585,7 +685,9 @@
   "desc": "Staatsvertrag de 1955",
   "cat": "c6",
   "tirage": 7000000,
-  "ref": "50e anniversaire du Traité d'État autrichien"
+  "ref": "50e anniversaire du Traité d'État autrichien",
+  "etat": 3,
+  "histoire": "Signé le 15 mai 1955 au palais du Belvédère, ce traité met fin à l'occupation alliée et rend sa souveraineté à l'Autriche. La pièce reprend les signatures et les sceaux."
  },
  {
   "f": "P1158943",
@@ -598,7 +700,9 @@
   "cat": "c303",
   "tirage": 30000000,
   "tirageNote": "Tirage total, tous ateliers confondus (A, D, F, G, J).",
-  "ref": "50e anniversaire de l'agenouillement de Willy Brandt à Varsovie, le 7 décembre 1970"
+  "ref": "50e anniversaire de l'agenouillement de Willy Brandt à Varsovie, le 7 décembre 1970",
+  "etat": 4,
+  "histoire": "Le 7 décembre 1970, le chancelier Willy Brandt s'agenouille devant le monument aux héros du ghetto de Varsovie. Le geste a marqué l'histoire."
  },
  {
   "f": "P1158944",
@@ -609,7 +713,9 @@
   "desc": "Face nationale courante",
   "cat": "s14",
   "tirage": 8680000,
-  "ref": "Fruits et fleurs de ronce des tourbières"
+  "ref": "Fruits et fleurs de ronce des tourbières",
+  "etat": 1,
+  "histoire": "La plaquebière, ou ronce des tourbières, est une baie dorée des marais nordiques, très appréciée en Finlande."
  },
  {
   "f": "P1158945",
@@ -620,7 +726,9 @@
   "desc": "2020",
   "cat": "c306",
   "tirage": 755000,
-  "ref": "Année internationale de la santé des végétaux"
+  "ref": "Année internationale de la santé des végétaux",
+  "etat": 3,
+  "histoire": "L'ONU avait fait de 2020 l'année de la santé des végétaux, pour alerter sur les maladies et ravageurs qui menacent les cultures."
  },
  {
   "f": "P1158946",
@@ -630,9 +738,11 @@
   "titre": "Nouvel arbre (chêne et olivier)",
   "desc": "Face nationale courante (2e type)",
   "cat": "s16",
-  "tirage": 35000,
-  "tirageNote": "Chiffre Wikipédia (35 000, frappe pour coffrets) ; une pièce trouvée en circulation suggère un tirage plus large : à confirmer.",
-  "ref": "Nouvel arbre (chêne et olivier)"
+  "tirage": null,
+  "tirageNote": "Wikipédia n'indique que 35 000 pièces (frappe pour coffrets), chiffre douteux pour une pièce trouvée en circulation : tirage laissé inconnu.",
+  "ref": "Nouvel arbre (chêne et olivier)",
+  "etat": 5,
+  "histoire": "Depuis 2022, l'arbre français mêle le chêne et l'olivier, pour la solidité et la paix. Le dessin est encore de Joaquin Jimenez."
  },
  {
   "f": "P1158947",
@@ -643,7 +753,9 @@
   "desc": "Centenaire de l'armistice (1918-2018)",
   "cat": "c247",
   "tirage": 15000000,
-  "ref": "Le Bleuet de France"
+  "ref": "Le Bleuet de France",
+  "etat": 3,
+  "histoire": "Le bleuet est l'équivalent français du coquelicot britannique : un symbole de mémoire et de soutien aux anciens combattants, né après la Première Guerre mondiale."
  },
  {
   "f": "P1158948",
@@ -654,7 +766,9 @@
   "desc": "1989-2019",
   "cat": "c281",
   "tirage": 10000000,
-  "ref": "30e anniversaire de la chute du Mur de Berlin, dans la nuit du 9 novembre- au 10 novembre 1989"
+  "ref": "30e anniversaire de la chute du Mur de Berlin, dans la nuit du 9 novembre- au 10 novembre 1989",
+  "etat": 3,
+  "histoire": "Le Mur tombe dans la nuit du 9 au 10 novembre 1989, après 28 ans. La France et l'Allemagne ont frappé cette pièce avec le même dessin."
  },
  {
   "f": "P1158949",
@@ -667,7 +781,9 @@
   "cat": "c271",
   "tirage": 30000000,
   "tirageNote": "Tirage total, tous ateliers confondus (A, D, F, G, J).",
-  "ref": "30e anniversaire de la chute du Mur de Berlin, dans la nuit du 9 novembre- au 10 novembre 1989"
+  "ref": "30e anniversaire de la chute du Mur de Berlin, dans la nuit du 9 novembre- au 10 novembre 1989",
+  "etat": 3,
+  "histoire": "Le Mur tombe dans la nuit du 9 au 10 novembre 1989, après 28 ans. La France et l'Allemagne ont frappé cette pièce avec le même dessin."
  },
  {
   "f": "P1158950",
@@ -678,7 +794,9 @@
   "desc": "Émission commune de la zone euro (HMÚ 1999-2009)",
   "cat": "k2009-Slovaquie",
   "tirage": 2500000,
-  "ref": "10 ans de l'Union économique et monétaire"
+  "ref": "10 ans de l'Union économique et monétaire",
+  "etat": 2,
+  "histoire": "Émise pour les dix ans de la monnaie unique, avec un dessin commun choisi par un vote en ligne. La Slovaquie venait tout juste d'adopter l'euro, en janvier 2009."
  },
  {
   "f": "P1158951",
@@ -689,7 +807,9 @@
   "desc": "Émission commune de la zone euro (1985-2015)",
   "cat": "k2015-Slovaquie",
   "tirage": 1000000,
-  "ref": "30 ans du drapeau européen"
+  "ref": "30 ans du drapeau européen",
+  "etat": 2,
+  "histoire": "Créé en 1955 pour le Conseil de l'Europe, le drapeau aux douze étoiles est adopté par les Communautés européennes en 1985."
  },
  {
   "f": "P1158952",
@@ -701,7 +821,9 @@
   "cat": "k2012-Allemagne",
   "tirage": 30725000,
   "tirageNote": "Tirage total, tous ateliers confondus (A, D, F, G, J).",
-  "ref": "10 ans des billets et pièces en euro"
+  "ref": "10 ans des billets et pièces en euro",
+  "etat": 3,
+  "histoire": "Les billets et pièces en euro arrivent dans les poches le 1er janvier 2002. Le dessin, commun à toute la zone, montre l'euro dans la vie de tous les jours."
  },
  {
   "f": "P1158953",
@@ -714,7 +836,9 @@
   "cat": "c142",
   "tirage": 30000000,
   "tirageNote": "Tirage total, tous ateliers confondus (A, D, F, G, J).",
-  "ref": "25e anniversaire de la réunification allemande"
+  "ref": "25e anniversaire de la réunification allemande",
+  "etat": 3,
+  "histoire": "« Nous sommes un seul peuple » : le slogan des manifestants de 1989 entoure la porte de Brandebourg. L'Allemagne est réunifiée le 3 octobre 1990."
  },
  {
   "f": "P1158954",
@@ -725,7 +849,9 @@
   "desc": "Le Discobole",
   "cat": "c1",
   "tirage": 50000000,
-  "ref": "Jeux olympiques d'Athènes de 2004"
+  "ref": "Jeux olympiques d'Athènes de 2004",
+  "etat": 2,
+  "histoire": "C'est la toute première 2 € commémorative de l'histoire. Elle montre le Discobole, d'après la sculpture antique de Myron."
  },
  {
   "f": "P1158955",
@@ -736,7 +862,9 @@
   "desc": "Tour Eiffel et monuments parisiens",
   "cat": "c449",
   "tirage": 24000000,
-  "ref": "Jeux olympiques et paralympiques 2024 à Paris (tour Eiffel)"
+  "ref": "Jeux olympiques et paralympiques 2024 à Paris (tour Eiffel)",
+  "etat": 4,
+  "histoire": "Paris a accueilli les Jeux du 26 juillet au 11 août 2024, cent ans après ceux de 1924."
  },
  {
   "f": "P1158956",
@@ -747,7 +875,9 @@
   "desc": "Torino 2006",
   "cat": "c17",
   "tirage": 40000000,
-  "ref": "Jeux olympiques d'hiver de Turin de 2006"
+  "ref": "Jeux olympiques d'hiver de Turin de 2006",
+  "etat": 2,
+  "histoire": "Turin a accueilli les Jeux d'hiver en février 2006. Un skieur file au-dessus de la Mole Antonelliana, le monument phare de la ville."
  },
  {
   "f": "P1158957",
@@ -758,7 +888,9 @@
   "desc": "",
   "cat": "c412",
   "tirage": 15000000,
-  "ref": "Coupe du monde de rugby à XV, en France, du 8 septembre au 28 octobre 2023"
+  "ref": "Coupe du monde de rugby à XV, en France, du 8 septembre au 28 octobre 2023",
+  "etat": 4,
+  "histoire": "La France a accueilli le tournoi du 8 septembre au 28 octobre 2023. L'Afrique du Sud l'a emporté 12-11 en finale contre la Nouvelle-Zélande."
  },
  {
   "f": "P1158958",
@@ -769,7 +901,9 @@
   "desc": "Championnat d'Europe de football en France",
   "cat": "c180",
   "tirage": 10000000,
-  "ref": "Championnat d'Europe de football 2016 en France, du 10 juin au 10 juillet 2016"
+  "ref": "Championnat d'Europe de football 2016 en France, du 10 juin au 10 juillet 2016",
+  "etat": 3,
+  "histoire": "Premier Euro à 24 équipes. Le Portugal bat la France 1-0 après prolongation en finale, au Stade de France."
  },
  {
   "f": "P1158959",
@@ -780,7 +914,9 @@
   "desc": "Willem-Alexander et Beatrix",
   "cat": "c107",
   "tirage": 3500000,
-  "ref": "200e anniversaire du Royaume des Pays-Bas"
+  "ref": "200e anniversaire du Royaume des Pays-Bas",
+  "etat": 2,
+  "histoire": "Le royaume est né du retour de Guillaume d'Orange en 1813. En 2013, Willem-Alexander succède à sa mère Beatrix : les deux profils sont sur la pièce."
  },
  {
   "f": "P1158960",
@@ -791,7 +927,9 @@
   "desc": "1er décembre",
   "cat": "c123",
   "tirage": 3000000,
-  "ref": "Journée mondiale contre le SIDA"
+  "ref": "Journée mondiale contre le SIDA",
+  "etat": 3,
+  "histoire": "La Journée mondiale de lutte contre le sida a lieu chaque 1er décembre depuis 1988. Le ruban rouge en est le symbole."
  },
  {
   "f": "P1158962",
@@ -803,7 +941,10 @@
   "cat": "c470",
   "tirage": 30000000,
   "tirageNote": "Tirage total, tous ateliers confondus (A, D, F, G, J).",
-  "ref": "35e anniversaire de la Réunification allemande"
+  "ref": "35e anniversaire de la Réunification allemande",
+  "etat": 4,
+  "histoire": "Les deux Allemagnes se réunissent le 3 octobre 1990. « Wir sind ein Volk » (nous sommes un seul peuple) était scandé dans les rues de RDA.",
+  "atelier": "F"
  },
  {
   "f": "P1158963",
@@ -814,7 +955,9 @@
   "desc": "Face nationale courante",
   "cat": "s18",
   "tirage": 6110000,
-  "ref": "Harpe celtique"
+  "ref": "Harpe celtique",
+  "etat": 3,
+  "histoire": "Elle s'inspire de la harpe dite de Brian Boru, conservée au Trinity College de Dublin. C'est l'emblème officiel de l'Irlande."
  },
  {
   "f": "P1158964",
@@ -826,7 +969,9 @@
   "cat": "s17",
   "tirage": 75340000,
   "tirageNote": "Hors variante « S » frappée en Finlande.",
-  "ref": "Europe enlevée par Zeus"
+  "ref": "Europe enlevée par Zeus",
+  "etat": 2,
+  "histoire": "Zeus, changé en taureau, enlève la princesse Europe, qui a donné son nom au continent. La scène vient d'une mosaïque de Sparte du IIIe siècle."
  },
  {
   "f": "P1158965",
@@ -837,7 +982,9 @@
   "desc": "",
   "cat": "c15",
   "tirage": 5000000,
-  "ref": "Rénovation de l'Atomium, à Bruxelles"
+  "ref": "Rénovation de l'Atomium, à Bruxelles",
+  "etat": 2,
+  "histoire": "Construit pour l'Expo 58, l'Atomium représente une maille de cristal de fer agrandie 165 milliards de fois. Il a rouvert en 2006 après rénovation."
  },
  {
   "f": "P1158966",
@@ -850,7 +997,9 @@
   "cat": "s0",
   "tirage": 29100000,
   "tirageNote": "Tirage de l'atelier G (Karlsruhe) pour 2003.",
-  "ref": "Aigle fédéral"
+  "ref": "Aigle fédéral",
+  "etat": 1,
+  "histoire": "L'aigle est le symbole de l'Allemagne depuis le Saint-Empire. La lettre G indique l'atelier de Karlsruhe."
  },
  {
   "f": "P1158967",
@@ -861,7 +1010,9 @@
   "desc": "Face nationale courante",
   "cat": "s31",
   "tirage": 21350000,
-  "ref": "France Prešeren"
+  "ref": "France Prešeren",
+  "etat": 2,
+  "histoire": "Le vers gravé, « Dieu bénisse toutes les nations », vient de la Zdravljica du poète France Prešeren, dont une strophe est l'hymne slovène."
  },
  {
   "f": "P1158968",
@@ -872,6 +1023,8 @@
   "desc": "World Food Programme",
   "cat": "c2",
   "tirage": 16000000,
-  "ref": "50e anniversaire du Programme alimentaire mondial"
+  "ref": "50e anniversaire du Programme alimentaire mondial",
+  "etat": 1,
+  "histoire": "Cette agence de l'ONU basée à Rome a été créée en 1961 contre la faim dans le monde. Elle a reçu le prix Nobel de la paix en 2020."
  }
 ]

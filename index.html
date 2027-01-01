@@ -3,6 +3,9 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="apple-touch-icon" href="assets/icone-180.png"><link rel="icon" type="image/png" href="assets/icone-64.png"><link rel="manifest" href="app.webmanifest">
+<meta name="apple-mobile-web-app-title" content="Pièces 2 €">
+<meta name="theme-color" content="#f6f3ee" media="(prefers-color-scheme:light)"><meta name="theme-color" content="#15130f" media="(prefers-color-scheme:dark)">
 <title>Ma collection de 2 €</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
@@ -65,6 +68,11 @@ label.chk{display:flex;align-items:center;gap:6px;color:var(--muted);font-size:1
 .rar{border-radius:999px;padding:2px 8px;font-size:11px;font-weight:600;white-space:nowrap}
 .rar.r1{background:var(--r1s);color:var(--r1)} .rar.r2{background:var(--r2s);color:var(--r2)} .rar.r3{background:var(--r3s);color:var(--r3)}
 .rar.r4{background:var(--r4s);color:var(--r4)} .rar.r5{background:var(--r5s);color:var(--r5)} .rar.r0{background:var(--chip);color:var(--muted)}
+.etat{display:flex;align-items:center;gap:7px;font-size:12.5px;margin-top:6px;color:var(--muted)}
+.pts{display:inline-flex;gap:3px} .pts i{width:7px;height:7px;border-radius:50%;background:var(--line)} .pts i.on{background:var(--gold)}
+.dlg .hist{margin:12px 0 0;line-height:1.55} .dlg dd .etat{margin:0;font-size:14px;color:inherit}
+select[hidden]{display:none}
+.coin.ph .fl{display:block;font-size:30px;line-height:1.3}
 .legend{display:flex;gap:6px;flex-wrap:wrap;align-items:center;font-size:12px;color:var(--muted);margin-top:10px}
 .empty{color:var(--muted);padding:40px 0;text-align:center}
 dialog{border:none;border-radius:20px;padding:0;max-width:min(520px,94vw);background:var(--surface);color:var(--ink);box-shadow:0 20px 60px rgba(0,0,0,.4)}
@@ -78,6 +86,7 @@ dialog::backdrop{background:rgba(10,8,5,.6)}
 .dlg dt{color:var(--muted)} .dlg dd{margin:0}
 .note{font-size:12.5px;color:var(--muted);margin-top:10px}
 .close{position:absolute;top:10px;right:10px;border:none;background:rgba(0,0,0,.55);color:#fff;border-radius:50%;width:34px;height:34px;font-size:18px;cursor:pointer;z-index:2}
+@media (max-width:600px){.chips{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none} .chips::-webkit-scrollbar{display:none} .chip{flex:none}}
 footer{color:var(--muted);font-size:13px;padding:40px 0}
 footer a{color:inherit}
 </style>
@@ -85,7 +94,7 @@ footer a{color:inherit}
 <body>
 <div class="wrap">
   <header>
-    <h1>Ma collection de pièces de 2 €</h1>
+    <h1>Ma collection de pièces de 2&nbsp;€</h1>
     <p class="sub">Pièces commémoratives et faces nationales de la zone euro.</p>
     <div class="stats" id="stats"></div>
     <div class="tabs" role="tablist">
@@ -99,6 +108,7 @@ footer a{color:inherit}
     <input type="search" id="q" placeholder="Rechercher (Rodin, JO, Hamburg…)">
     <select id="type"><option value="">Tous les types</option><option>Commémorative</option><option>Commune</option><option>Courante</option></select>
     <select id="rar"><option value="">Toutes raretés</option></select>
+    <select id="etat"><option value="">Tous les états</option></select>
     <select id="sort"></select>
     <label class="chk" id="annWrap" hidden><input type="checkbox" id="ann" checked> Inclure les pièces annoncées</label>
   </div>
@@ -107,6 +117,7 @@ footer a{color:inherit}
 <main class="wrap" id="list"></main>
 <div class="wrap"><footer>
   Rareté estimée d'après le tirage officiel : <span id="legend"></span><br>
+  État : note subjective de 1 à 5, estimée d'après la photo de la face nationale.<br>
   Catalogue et tirages : listes Wikipédia des pièces commémoratives de 2 € (2004-2026) et tableaux de tirage des faces nationales. Les images des pièces manquantes sont chargées depuis Wikipédia (connexion nécessaire).
 </footer></div>
 
@@ -116,6 +127,7 @@ footer a{color:inherit}
   <div class="body">
     <div class="meta"><span id="d-pays"></span><span class="tag" id="d-type"></span></div>
     <h3 id="d-title"></h3><p id="d-desc" style="margin:0;color:var(--muted)"></p>
+    <p class="hist" id="d-hist"></p>
     <dl id="d-dl"></dl>
     <p class="note" id="d-note"></p>
   </div>
@@ -127,6 +139,8 @@ const FLAGS={"Allemagne":"🇩🇪","Andorre":"🇦🇩","Autriche":"🇦🇹","
 const RAR=[[50000,'Très rare','r1'],[300000,'Rare','r2'],[1000000,'Peu courante','r3'],[10000000,'Courante','r4'],[Infinity,'Très courante','r5']];
 const rarity=t=>t==null?['Tirage inconnu','r0',9]:(i=>[RAR[i][1],RAR[i][2],i])(RAR.findIndex(r=>t<r[0]));
 const fmt=n=>n==null?'—':n>=1e6?(n/1e6).toLocaleString('fr-FR',{maximumFractionDigits:n<1e7?2:1})+' M':n.toLocaleString('fr-FR');
+const ETATS=['','Très usée','Usée','Normale','Bon état','Neuve'];
+const etatTag=n=>n?`<span class="etat"><span class="pts" aria-hidden="true">${[1,2,3,4,5].map(i=>`<i${i<=n?' class="on"':''}></i>`).join('')}</span>${ETATS[n]}</span>`:'';
 const $=id=>document.getElementById(id);
 const norm=s=>String(s).normalize('NFD').replace(/[̀-ͯ]/g,'').toLowerCase();
 const esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
@@ -140,23 +154,26 @@ let tab='mine', pays=null;
 
 // stats
 const rarest=coins.filter(c=>c.tirage&&c.type!=='Courante').sort((a,b)=>a.tirage-b.tirage)[0];
-const pct=Math.round(owned.size/cat.length*1000)/10;
+const emises=cat.filter(c=>!c.annonce), ownEmises=emises.filter(c=>owned.has(c.id)).length; // les pièces annoncées ne comptent pas
+const pct=Math.round(ownEmises/emises.length*1000)/10;
 $('stats').innerHTML=[
   [coins.length,'pièces'],[owned.size,'pièces différentes'],[Object.keys(ownByPays).length,'pays'],
   [coins.filter(c=>c.type!=='Courante').length,'commémoratives']].map(([b,s])=>`<div class="stat"><b>${b}</b><span>${s}</span></div>`).join('')+
-  `<div class="stat" style="min-width:200px"><b>${pct.toLocaleString('fr-FR')} %</b><span>du catalogue (${owned.size} / ${cat.length})</span><div class="bar"><i style="width:${pct}%"></i></div></div>`+
+  `<div class="stat" style="min-width:200px"><b>${pct.toLocaleString('fr-FR')} %</b><span>des pièces émises (${ownEmises} / ${emises.length})</span><div class="bar"><i style="width:${pct}%"></i></div></div>`+
   `<div class="stat"><b>${fmt(rarest.tirage)}</b><span>ta commémorative la plus rare : ${esc(rarest.titre)} (${rarest.pays} ${rarest.annee})</span></div>`;
 $('n-mine').textContent=coins.length; $('n-missing').textContent=missing.length;
 $('legend').innerHTML=RAR.map((r,i)=>`<span class="rar ${r[2]}">${r[1]}</span> ${i===0?'&lt; 50 000':i===1?'&lt; 300 000':i===2?'&lt; 1 M':i===3?'&lt; 10 M':'≥ 10 M'}`).join(' · ');
 RAR.forEach(r=>$('rar').insertAdjacentHTML('beforeend',`<option value="${r[2]}">${r[1]}</option>`));
 
-const SORTS={mine:[['pays','Grouper par pays'],['annee','Grouper par année'],['rare','Plus rares d\'abord'],['recent','Plus récentes d\'abord']],
-             missing:[['pays','Grouper par pays'],['annee','Grouper par année'],['rare','Plus rares d\'abord'],['common','Plus faciles à trouver']]};
+[5,4,3,2,1].forEach(n=>$('etat').insertAdjacentHTML('beforeend',`<option value="${n}">${ETATS[n]}</option>`));
+
+const SORTS={mine:[['annee','Grouper par année'],['pays','Grouper par pays'],['rare','Plus rares d\'abord'],['etat','Meilleur état d\'abord']],
+             missing:[['annee','Grouper par année'],['pays','Grouper par pays'],['rare','Plus rares d\'abord'],['common','Plus faciles à trouver']]};
 function setTab(t){
   tab=t; pays=null;
   document.querySelectorAll('.tab').forEach(b=>b.setAttribute('aria-selected',b.dataset.tab===t));
   $('sort').innerHTML=SORTS[t].map(([v,l])=>`<option value="${v}">${l}</option>`).join('');
-  $('annWrap').hidden=t!=='missing'; chips(); render();
+  $('annWrap').hidden=t!=='missing'; $('etat').hidden=t!=='mine'; chips(); render();
 }
 document.querySelectorAll('.tab').forEach(b=>b.onclick=()=>setTab(b.dataset.tab));
 
@@ -174,7 +191,7 @@ function chips(){
   }
   $('chips').innerHTML=html;
 }
-$('chips').onclick=e=>{const b=e.target.closest('.chip'); if(!b) return; pays=b.dataset.p||null; chips(); render();};
+$('chips').onclick=e=>{const b=e.target.closest('.chip'); if(!b) return; const x=$('chips').scrollLeft; pays=b.dataset.p||null; chips(); $('chips').scrollLeft=x; render();};
 
 function rarTag(t){const [l,c]=rarity(t); return `<span class="rar ${c}">${l}</span>`;}
 function cardMine(c,i){
@@ -182,28 +199,30 @@ function cardMine(c,i){
     <div class="coin"><img loading="lazy" src="img/${c.f}.webp" alt="${esc(c.titre)}"></div>
     <div class="meta"><span>${FLAGS[c.pays]||''} ${c.pays} · ${c.annee}</span><span class="tag ${c.type!=='Courante'?'c':''}">${c.type}</span></div>
     <h3>${esc(c.titre)}</h3>${c.desc?`<p>${esc(c.desc)}</p>`:''}
-    <div class="tir"><span>Tirage <b>${fmt(c.tirage)}</b></span>${rarTag(c.tirage)}</div></button>`;
+    <div class="tir"><span>Tirage <b>${fmt(c.tirage)}</b></span>${rarTag(c.tirage)}</div>${etatTag(c.etat)}</button>`;
 }
+const vide=p=>`<span><span class="fl">${FLAGS[p]||''}</span>Pas d'image</span>`;
+function sansImage(i){const b=i.parentNode; b.className='coin ph'; b.innerHTML=vide(i.dataset.p);}
 function cardMiss(c,i){
   const src=wiki(c.img,240);
-  const pic=src?`<div class="coin"><img loading="lazy" src="${src}" alt="" onerror="this.parentNode.className='coin ph';this.parentNode.textContent='Pas d\\'image'"></div>`
-               :`<div class="coin ph">${c.type==='Courante'?'Face courante':'Pas d\'image'}</div>`;
+  const pic=src?`<div class="coin"><img loading="lazy" src="${src}" alt="" onerror="sansImage(this)" data-p="${c.pays}"></div>`
+               :`<div class="coin ph">${vide(c.pays)}</div>`;
   return `<button class="card" data-k="x${i}">${pic}
     <div class="meta"><span>${FLAGS[c.pays]||''} ${c.pays} · ${c.periode||c.annee}</span><span class="tag ${c.type!=='Courante'?'c':''}">${c.annonce?'Annoncée':c.type}</span></div>
     <h3>${esc(c.titre)}</h3>
     <div class="tir">${c.type==='Courante'?'<span>Tirages variables selon l\'année</span>':`<span>Tirage <b>${fmt(c.tirage)}</b></span>${rarTag(c.tirage)}`}</div></button>`;
 }
 function render(){
-  const q=norm($('q').value.trim()), t=$('type').value, r=$('rar').value, s=$('sort').value, ann=$('ann').checked;
+  const q=norm($('q').value.trim()), t=$('type').value, r=$('rar').value, s=$('sort').value, et=tab==='mine'?$('etat').value:'', ann=$('ann').checked;
   const src=tab==='mine'?coins:missing;
   let list=src.map((c,i)=>({c,i})).filter(({c})=>(!pays||c.pays===pays)&&(!t||c.type===t)&&
-    (!r||rarity(c.tirage)[1]===r)&&(tab==='mine'||ann||!c.annonce)&&
+    (!r||rarity(c.tirage)[1]===r)&&(tab==='mine'||ann||!c.annonce)&&(!et||c.etat===+et)&&
     (!q||norm([c.titre,c.desc,c.ref,c.pays,c.annee,c.type].join(' ')).includes(q)));
   const card=x=>tab==='mine'?cardMine(x.c,x.i):cardMiss(x.c,x.i);
   if(!list.length){$('list').innerHTML=`<p class="empty">${tab==='missing'&&!q&&!t&&!r?'Rien ne manque ici, bravo !':'Aucune pièce ne correspond.'}</p>`;return;}
   const big=v=>v==null?Infinity:v;
-  if(s==='rare'||s==='recent'||s==='common'){
-    list.sort(s==='rare'?(a,b)=>big(a.c.tirage)-big(b.c.tirage):s==='common'?(a,b)=>(b.c.tirage||0)-(a.c.tirage||0):(a,b)=>b.c.annee-a.c.annee);
+  if(s==='rare'||s==='etat'||s==='common'){
+    list.sort(s==='rare'?(a,b)=>big(a.c.tirage)-big(b.c.tirage):s==='common'?(a,b)=>(b.c.tirage||0)-(a.c.tirage||0):(a,b)=>b.c.etat-a.c.etat||b.c.annee-a.c.annee);
     $('list').innerHTML=`<div class="grid">${list.map(card).join('')}</div>`;return;
   }
   const key=s==='annee'?'annee':'pays', groups={};
@@ -216,7 +235,7 @@ function render(){
     return `<section class="group${tab==='missing'?' missing':''}"><h2>${key==='pays'?(FLAGS[g]||'')+' ':''}${g}<small>${items.length} pièce${items.length>1?'s':''}${tab==='missing'?' manquante'+(items.length>1?'s':''):''}</small>${extra}</h2>
       <div class="grid">${items.map(card).join('')}</div></section>`}).join('');
 }
-['q','type','rar','sort','ann'].forEach(id=>$(id).addEventListener('input',render));
+['q','type','rar','etat','sort','ann'].forEach(id=>$(id).addEventListener('input',render));
 
 $('list').onclick=e=>{const b=e.target.closest('.card'); if(!b) return;
   const k=b.dataset.k, mine=k[0]==='m', c=(mine?coins:missing)[+k.slice(1)];
@@ -224,10 +243,11 @@ $('list').onclick=e=>{const b=e.target.closest('.card'); if(!b) return;
   $('d-pic').innerHTML=img?`<img src="${img}" alt="">`:`<div class="coin ph" style="width:200px">Pas d'image</div>`;
   $('d-pays').textContent=`${FLAGS[c.pays]||''} ${c.pays}`; $('d-type').textContent=c.annonce?'Annoncée':c.type;
   $('d-title').textContent=c.titre; $('d-desc').textContent=mine?(c.desc||''):'';
+  $('d-hist').textContent=c.histoire||''; $('d-hist').hidden=!c.histoire;
   const [rl]=rarity(c.tirage);
   $('d-dl').innerHTML=`<dt>Année</dt><dd>${c.periode||c.annee}</dd>`+
     (c.type==='Courante'&&!mine?'':`<dt>Tirage</dt><dd>${c.tirage!=null?c.tirage.toLocaleString('fr-FR')+' pièces':'inconnu'}</dd><dt>Rareté</dt><dd>${rl}</dd>`)+
-    (mine&&c.atelier?`<dt>Atelier</dt><dd>${c.atelier}</dd>`:'')+(mine?`<dt>Photo</dt><dd>${c.f}.JPG</dd>`:'')+
+    (mine&&c.etat?`<dt>État</dt><dd>${etatTag(c.etat)}</dd>`:'')+(mine&&c.atelier?`<dt>Atelier</dt><dd>${c.atelier}</dd>`:'')+(mine?`<dt>Photo</dt><dd>${c.f}.JPG</dd>`:'')+
     (mine&&c.ref&&c.ref!==c.titre?`<dt>Référence</dt><dd>${esc(c.ref)}</dd>`:'');
   $('d-note').textContent=mine?(c.tirageNote||''):(c.type==='Courante'?'Face nationale courante : le tirage dépend du millésime.':c.pays==='Allemagne'&&c.type==='Commémorative'?'Tirage total, tous ateliers confondus (A, D, F, G, J).':'');
   $('dlg').showModal();};
